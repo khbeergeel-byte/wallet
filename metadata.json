@@ -1,0 +1,5 @@
+{
+  "name": "Somali Mobile Wallet Tracker",
+  "description": "A mobile-first application to generate USSD codes for Zaad and eDahab transfers and track financial transactions with summaries.",
+  "requestFramePermissions": []
+}
